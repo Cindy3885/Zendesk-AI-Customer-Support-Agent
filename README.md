@@ -119,7 +119,7 @@ Configuration of Zara's role, instructions, capabilities and response outputs.
 
 ![Zara Agent Responses Overview](zendesk_agent_responses.png)
 
-![Zara Agent Responses – Additional Overview](zendesk_agent_responses_2.png)
+![Zara Agent Responses – Additional Overview](zendesk_agent_responses%_2.png)
 
 Overview of the Zendesk environment showing four customer tickets successfully responded to by Zara.
 
