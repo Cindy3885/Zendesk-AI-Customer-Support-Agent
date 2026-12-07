@@ -119,7 +119,7 @@ Configuration of Zara's role, instructions, capabilities and response outputs.
 
 ![Zara Agent Responses Overview](zendesk_agent_responses.png)
 
-![Zara Agent Responses – Additional Overview](zendesk_agent_responses%_2.png)
+![Zara Agent Responses – Additional Overview](zendesk_agent_responses%20_2.png)
 
 Overview of the Zendesk environment showing four customer tickets successfully responded to by Zara.
 
@@ -129,7 +129,7 @@ Overview of the Zendesk environment showing four customer tickets successfully r
 
 Example of a Zendesk ticket notification email.
 
-![Zara Customer Support Response Email](zendesk_ticket_agent_response_email.png)
+![Zara Customer Support Response Email](zendesk_ticket_agent_ticket_response_email.png)
 
 Example showing Zara's generated customer-facing response delivered through Zendesk's email notification system.
 
